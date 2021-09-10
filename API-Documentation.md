@@ -45,18 +45,18 @@ The user is created and authenticated.
 
 Authenticates user.
 
-### Endpoint
+**Endpoint**
 
 ```
 POST /api/v1/authenticate
 ```
 
-### Request body schema
+**Request body schema**
 
 - email (required): string
 - password (required): string
 
-### Request body sample
+**Request body sample**
 
 ```
 {
@@ -65,7 +65,7 @@ POST /api/v1/authenticate
 }
 ```
 
-### Response sample:
+**Response sample**
 
 ```
 200 OK
@@ -79,7 +79,7 @@ POST /api/v1/authenticate
 
 # Tasks
 
-## Authorization
+**Authorization**
 
 The `auth_token` key returned in the `authentication` or `signup` endpoints
 should be passed in the "Authentication" HTTP header. For example:
@@ -90,7 +90,7 @@ Authorization: 401f7ac837da42b97f613d789819ff93537bee6a
 
 ## List tasks
 
-### Endpoint
+1. Endpoint
 
 ```
 GET /api/v1/tasks

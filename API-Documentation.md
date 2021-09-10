@@ -3,7 +3,7 @@
 ## Sign up 
 Creates and authenticates users.
 
-#### Endpoint
+### Endpoint
 
 ```
 POST /api/v1/signup
@@ -20,7 +20,7 @@ The user is created and authenticated.
       - 0 for managers
       - 1 for technicians
 
-### Request body sample:
+### Request body sample
 
 ```
 {
@@ -51,12 +51,12 @@ Authenticates user.
 POST /api/v1/authenticate
 ```
 
-### Request body schema:
+### Request body schema
 
 - email (required): string
 - password (required): string
 
-### Request body sample:
+### Request body sample
 
 ```
 {
@@ -99,7 +99,7 @@ GET /api/v1/tasks
 A manager will see all tasks from all technicians.
 A technician will see all his/her own tasks.
 
-### Response sample:
+### Response sample
 
 `200 OK`
 
@@ -128,7 +128,7 @@ A technician can see his/her own specific task.
 GET /api/v1/tasks/{id}
 ```
 
-### Response sample:
+### Response sample
 
 `200 OK`
 
@@ -167,7 +167,7 @@ POST /api/v1/tasks
   }
 ```
 
-### Response sample:
+### Response sample
 
 `200 OK`
 
@@ -194,7 +194,7 @@ A technician cannot delete tasks.
 DELETE /api/v1/tasks/{id}
 ```
 
-### Response sample:
+### Response sample
 
 `204 No Content`
 
@@ -209,7 +209,7 @@ A technician can perform tasks.
 PUT /api/v1/tasks/{id}/perform
 ```
 
-### Response sample:
+### Response sample
 
 `200 OK`
 

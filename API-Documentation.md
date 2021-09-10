@@ -186,7 +186,7 @@ POST /api/v1/tasks
 }
 ```
 
-# Update a task
+## Update a task
 
 A manager cannot update a task.
 A technician can update his/her own tasks.

@@ -9,8 +9,6 @@ Creates and authenticates users.
 POST /api/v1/signup
 ```
 
-The user is created and authenticated.
-
 **Request body schema**
 
 - email (required): string

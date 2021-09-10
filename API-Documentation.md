@@ -90,7 +90,7 @@ Authorization: 401f7ac837da42b97f613d789819ff93537bee6a
 
 ## List tasks
 
-1. Endpoint
+**Endpoint**
 
 ```
 GET /api/v1/tasks
@@ -99,7 +99,7 @@ GET /api/v1/tasks
 A manager will see all tasks from all technicians.
 A technician will see all his/her own tasks.
 
-### Response sample
+**Response sample**
 
 `200 OK`
 
@@ -122,13 +122,13 @@ A technician will see all his/her own tasks.
 A manager can see a single task from a any technician.
 A technician can see his/her own specific task.
 
-### Endpoint
+**Endpoint**
 
 ```
 GET /api/v1/tasks/{id}
 ```
 
-### Response sample
+**Response sample**
 
 `200 OK`
 
@@ -149,13 +149,13 @@ GET /api/v1/tasks/{id}
 A manager cannot create tasks.
 A technician can create his/her own tasks.
 
-### Endpoint
+**Endpoint**
 
 ```
 POST /api/v1/tasks
 ```
 
-### Request body sample
+**Request body sample**
 
 ```
   {
@@ -167,7 +167,7 @@ POST /api/v1/tasks
   }
 ```
 
-### Response sample
+**Response sample**
 
 `200 OK`
 
@@ -188,13 +188,13 @@ POST /api/v1/tasks
 A manager can delete tasks.
 A technician cannot delete tasks.
 
-### Enpoint
+**Enpoint**
 
 ```
 DELETE /api/v1/tasks/{id}
 ```
 
-### Response sample
+**Response sample**
 
 `204 No Content`
 
@@ -203,13 +203,13 @@ DELETE /api/v1/tasks/{id}
 A manager cannot perform tasks.
 A technician can perform tasks.
 
-### Enpoint
+**Enpoint**
 
 ```
 PUT /api/v1/tasks/{id}/perform
 ```
 
-### Response sample
+**Response sample**
 
 `200 OK`
 
@@ -240,13 +240,13 @@ Authorization: 401f7ac837da42b97f613d789819ff93537bee6a
 A manager can see notifications.
 A technician cannot see notifications.
 
-### Enpoint
+**Enpoint**
 
 ```
 GET /api/v1/notificiations
 ```
 
-### Response sample
+**Response sample**
 
 `200 OK `
 
@@ -267,13 +267,13 @@ GET /api/v1/notificiations
 A manager can mark a notification as read.
 A technician cannot mark a notification as read.
 
-### Enpoint
+**Enpoint**
 
 ```
 PUT /api/v1/notificiations/{id}/read
 ```
 
-### Response sample
+**Response sample**
 
 `200 OK`
 
@@ -292,13 +292,13 @@ PUT /api/v1/notificiations/{id}/read
 A manager can mark a notification as unread.
 A technician cannot mark a notification as unread.
 
-### Enpoint
+**Enpoint**
 
 ```
 PUT /api/v1/notificiations/{id}/unread
 ```
 
-### Response sample
+**Response sample**
 
 `200 OK`
 

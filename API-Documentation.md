@@ -77,6 +77,8 @@ POST /api/v1/authenticate
 }
 ```
 
+# Tasks
+
 ## Authorization
 
 The `auth_token` key returned in the `authentication` or `signup` endpoints
@@ -85,8 +87,6 @@ should be passed in the "Authentication" HTTP header. For example:
 ```
 Authorization: 401f7ac837da42b97f613d789819ff93537bee6a
 ```
-
-# Tasks
 
 ## List tasks
 
@@ -226,6 +226,15 @@ PUT /api/v1/tasks/{id}/perform
 ```
 
 # Notifications
+**Authorization**
+
+The `auth_token` key returned in the `authentication` or `signup` endpoints
+should be passed in the "Authentication" HTTP header. For example:
+
+```
+Authorization: 401f7ac837da42b97f613d789819ff93537bee6a
+```
+
 ## List notifications
 
 A manager can see notifications.

@@ -3,7 +3,7 @@
 ## Sign up 
 Creates and authenticates users.
 
-### Endpoint
+#### Endpoint
 
 ```
 POST /api/v1/signup
@@ -11,7 +11,7 @@ POST /api/v1/signup
 
 The user is created and authenticated.
 
-### Request body schema:
+### Request body schema
 
 - email (required): string
 - password (required): string

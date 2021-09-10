@@ -14,9 +14,8 @@ POST /api/v1/signup
 - email (required): string
 - password (required): string
 - role: integer
-   - valid values:
-      - 0 for managers
-      - 1 for technicians
+    - 0 for managers
+    - 1 for technicians
 
 **Request body sample**
 
@@ -94,8 +93,8 @@ Authorization: 401f7ac837da42b97f613d789819ff93537bee6a
 GET /api/v1/tasks
 ```
 
-A manager will see all tasks from all technicians.
-A technician will see all his/her own tasks.
+A manager can see all tasks from all technicians.
+A technician can see all his/her own tasks.
 
 **Response sample**
 
@@ -117,7 +116,7 @@ A technician will see all his/her own tasks.
 
 ## Show a task
 
-A manager can see a single task from a any technician.
+A manager can see a single task from any technician.
 A technician can see his/her own specific task.
 
 **Endpoint**
@@ -153,6 +152,12 @@ A technician can create his/her own tasks.
 POST /api/v1/tasks
 ```
 
+**Request body schema**
+
+- task
+ - name: string
+ - summary: string
+
 **Request body sample**
 
 ```
@@ -181,12 +186,57 @@ POST /api/v1/tasks
 }
 ```
 
+# Update a task
+
+A manager cannot update a task.
+A technician can update his/her own tasks.
+
+**Endpoint**
+
+```
+PUT /api/v1/tasks/{id}
+```
+
+**Request body schema**
+
+- task
+ - name: string
+ - summary: string
+
+**Request body sample**
+
+```
+  {
+    "task":
+    {
+      "name": "task name",
+      "summary": "new summary"
+    }
+  }
+```
+
+**Response sample**
+
+`200 OK`
+
+```
+{
+  "id": 1,
+  "summary": "new summary",
+  "performed_at": "2021-09-09T19:43:31.000Z",
+  "created_at": "2021-09-09T18:48:38.334Z",
+  "updated_at": "2021-09-09T19:43:32.023Z",
+  "user_id": 3,
+  "name": "task name"
+}
+```
+
 ## Delete a task
 
 A manager can delete tasks.
 A technician cannot delete tasks.
 
-**Enpoint**
+**Endpoint**
 
 ```
 DELETE /api/v1/tasks/{id}
@@ -201,7 +251,7 @@ DELETE /api/v1/tasks/{id}
 A manager cannot perform tasks.
 A technician can perform tasks.
 
-**Enpoint**
+**Endpoint**
 
 ```
 PUT /api/v1/tasks/{id}/perform
@@ -238,7 +288,7 @@ Authorization: 401f7ac837da42b97f613d789819ff93537bee6a
 A manager can see notifications.
 A technician cannot see notifications.
 
-**Enpoint**
+**Endpoint**
 
 ```
 GET /api/v1/notificiations
@@ -265,7 +315,7 @@ GET /api/v1/notificiations
 A manager can mark a notification as read.
 A technician cannot mark a notification as read.
 
-**Enpoint**
+**Endpoint**
 
 ```
 PUT /api/v1/notificiations/{id}/read
@@ -290,7 +340,7 @@ PUT /api/v1/notificiations/{id}/read
 A manager can mark a notification as unread.
 A technician cannot mark a notification as unread.
 
-**Enpoint**
+**Endpoint**
 
 ```
 PUT /api/v1/notificiations/{id}/unread
